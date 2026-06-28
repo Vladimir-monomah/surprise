@@ -1,0 +1,16 @@
+@media (max-width: 480px) {
+  .wedding-date {
+    font-size: 1.4rem;
+  }
+
+  .modal-content {
+    padding: 1rem;
+    max-width: none;
+    width: 95%;
+  }
+
+  .game-card {
+    aspect-ratio: 1;
+    min-width: 80px;
+  }
+}

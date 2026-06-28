@@ -1,0 +1,65 @@
+﻿@{
+    ViewData["Title"] = "Сюрприз для любимой";
+}
+
+<!-- Кнопка-заглушка (Автоплей) -->
+<div id="play-overlay" class="play-overlay d-flex align-items-center justify-content-center text-center">
+    <div class="container-sm">
+        <h1 class="fw-bold text-white mb-3 display-5">Сюрприз для тебя, любимая моя❤️</h1>
+        <p class="lead text-white-50 mb-4">Нажми кнопку, чтобы открыть наш секрет и услышать нашу песню.</p>
+        <button id="start-btn" class="btn btn-danger btn-lg px-5 shadow-sm">
+            <i class="bi bi-play-fill me-2"></i> Слушать нашу песню
+        </button>
+    </div>
+</div>
+
+<!-- Фоновое слайдшоу + Сердце + Дата -->
+<section id="hero" class="hero-section">
+    <!-- Контейнер для слайдшоу -->
+    <div class="slideshow-container">
+        <!-- Фото будут добавляться сюда через JS -->
+    </div>
+    
+    <!-- Контейнер сердца и даты (по центру) -->
+    <div id="heart-container" class="heart-container">
+        <div id="heart-shape" class="heart"></div>
+        <span id="wedding-date" class="wedding-date">17.07.2026</span>
+    </div>
+</section>
+
+<!-- Модальное окно с признанием -->
+<div id="love-modal" class="modal fade" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 shadow-lg">
+            <div class="modal-header bg-light">
+                <h5 class="modal-title fw-bold">Моё признание</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <p class="code-style mb-3">return "I love you";</p>
+                <hr>
+                <!-- Блок для текста признания с анимацией -->
+                <div id="romantic-message-container" class="text-center">
+                    <p id="romantic-message" class="fs-5 fw-normal text-dark lh-lg mb-4">
+                        Эта строка кода — самое честное, что я могу написать: return "I love you". 
+                        Потому что моя любовь к тебе — это не переменная, а константа. Она не меняется, не обнуляется и не зависит от условий.
+                    </p>
+                    
+                    <!-- Кнопка для смены текста -->
+                    <button id="next-confession-btn" class="btn btn-outline-primary rounded-pill px-4">
+                        Читать дальше <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Аудио файл -->
+<audio id="wedding-song" loop preload="auto">
+    <source src="~/audio/на свадьбу.mp3" type="audio/mpeg" />
+</audio>
+
+@section Scripts {
+    <script src="~/js/wedding.js" asp-append-version="true"></script>
+}
